@@ -145,7 +145,10 @@
 &lt;h3 id="betika-contract---senior-software-engineer"&gt;Betika (Contract) - Senior Software Engineer&lt;/h3&gt;
 &lt;p&gt;&lt;strong&gt;Remote | March 2026 to Present&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Contract engagement focused on backend delivery and platform development.&lt;/li&gt;
+&lt;li&gt;Developed a Go-based double-entry wallet ledger and implemented the gRPC API for postings and reversals.&lt;/li&gt;
+&lt;li&gt;Took end-of-day ledger snapshots into production on Kubernetes and built a ledger-backed GraphQL transaction history API.&lt;/li&gt;
+&lt;li&gt;Redesigned payment event publishing to process customers in parallel while preserving order for each customer.&lt;/li&gt;
+&lt;li&gt;Added Prometheus metrics, Grafana dashboards and GitOps-managed alerts for the wallet platform.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id="banked---senior-backend-engineer-payments"&gt;Banked - Senior Backend Engineer, Payments&lt;/h3&gt;
 &lt;p&gt;&lt;strong&gt;Remote | November 2021 to February 2026&lt;/strong&gt;&lt;/p&gt;</description><content>&lt;h2 id="profile"&gt;Profile&lt;/h2&gt;
@@ -154,7 +157,10 @@
 &lt;h3 id="betika-contract---senior-software-engineer"&gt;Betika (Contract) - Senior Software Engineer&lt;/h3&gt;
 &lt;p&gt;&lt;strong&gt;Remote | March 2026 to Present&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;Contract engagement focused on backend delivery and platform development.&lt;/li&gt;
+&lt;li&gt;Developed a Go-based double-entry wallet ledger and implemented the gRPC API for postings and reversals.&lt;/li&gt;
+&lt;li&gt;Took end-of-day ledger snapshots into production on Kubernetes and built a ledger-backed GraphQL transaction history API.&lt;/li&gt;
+&lt;li&gt;Redesigned payment event publishing to process customers in parallel while preserving order for each customer.&lt;/li&gt;
+&lt;li&gt;Added Prometheus metrics, Grafana dashboards and GitOps-managed alerts for the wallet platform.&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id="banked---senior-backend-engineer-payments"&gt;Banked - Senior Backend Engineer, Payments&lt;/h3&gt;
 &lt;p&gt;&lt;strong&gt;Remote | November 2021 to February 2026&lt;/strong&gt;&lt;/p&gt;
@@ -162,8 +168,8 @@
 &lt;li&gt;Led redesign of the core payments platform, decomposing a legacy monolith into event-driven Go microservices with clear ownership.&lt;/li&gt;
 &lt;li&gt;Owned end-to-end rebuild of UK Open Banking payments, including architecture, migration strategy, and production rollout.&lt;/li&gt;
 &lt;li&gt;Led a zero-impact production database migration for core payments data with validation, backfills, and rollback controls.&lt;/li&gt;
-&lt;li&gt;Drove messaging queue migration for payments workflows using dual writes, consumer cutover, and replay while preserving correctness and ordering.&lt;/li&gt;
-&lt;li&gt;Designed reusable NATS service tooling and Helm abstractions that improved consistency and reduced operational overhead.&lt;/li&gt;
+&lt;li&gt;Validated Google Cloud Pub/Sub ahead of adoption and drove the payments messaging migration using dual writes, staged consumer cutovers and replay.&lt;/li&gt;
+&lt;li&gt;Built NATS service tooling adopted company-wide by eight teams: four payments teams, one platform team and three product teams. Also built reusable Helm abstractions.&lt;/li&gt;
 &lt;li&gt;Acted as technical lead for payments infrastructure standards across Kubernetes, Terraform, CI/CD, and observability.&lt;/li&gt;
 &lt;li&gt;Drove production integrations with Visa to deliver a UK VRP solution across internal and external teams.&lt;/li&gt;
 &lt;li&gt;Enabled connectivity to 300+ European banks via multiple aggregators.&lt;/li&gt;
