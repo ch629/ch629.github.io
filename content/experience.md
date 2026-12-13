@@ -15,7 +15,10 @@ Senior backend engineer specializing in Go-based distributed systems and payment
 
 **Remote | March 2026 to Present**
 
-- Contract engagement focused on backend delivery and platform development.
+- Developed a Go-based double-entry wallet ledger and implemented the gRPC API for postings and reversals.
+- Took end-of-day ledger snapshots into production on Kubernetes and built a ledger-backed GraphQL transaction history API.
+- Redesigned payment event publishing to process customers in parallel while preserving order for each customer.
+- Added Prometheus metrics, Grafana dashboards and GitOps-managed alerts for the wallet platform.
 
 ### Banked - Senior Backend Engineer, Payments
 
@@ -24,8 +27,8 @@ Senior backend engineer specializing in Go-based distributed systems and payment
 - Led redesign of the core payments platform, decomposing a legacy monolith into event-driven Go microservices with clear ownership.
 - Owned end-to-end rebuild of UK Open Banking payments, including architecture, migration strategy, and production rollout.
 - Led a zero-impact production database migration for core payments data with validation, backfills, and rollback controls.
-- Drove messaging queue migration for payments workflows using dual writes, consumer cutover, and replay while preserving correctness and ordering.
-- Designed reusable NATS service tooling and Helm abstractions that improved consistency and reduced operational overhead.
+- Validated Google Cloud Pub/Sub ahead of adoption and drove the payments messaging migration using dual writes, staged consumer cutovers and replay.
+- Built NATS service tooling adopted company-wide by eight teams: four payments teams, one platform team and three product teams. Also built reusable Helm abstractions.
 - Acted as technical lead for payments infrastructure standards across Kubernetes, Terraform, CI/CD, and observability.
 - Drove production integrations with Visa to deliver a UK VRP solution across internal and external teams.
 - Enabled connectivity to 300+ European banks via multiple aggregators.
